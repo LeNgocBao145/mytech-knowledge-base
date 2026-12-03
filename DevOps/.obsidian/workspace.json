@@ -4,63 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "6aa6f6f148d6ec74",
+        "id": "4c79f3d016d677e3",
         "type": "tabs",
         "children": [
           {
-            "id": "04e9c1fc18b35285",
+            "id": "68ff2a636cd3a05a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GitOps/GitOps Principles.md",
+                "file": "Kubernetes Advanced Service Mesh Istio/Revisions and Tags.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GitOps Principles"
-            }
-          },
-          {
-            "id": "5544b2436d85a9eb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Keycloak.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Keycloak"
-            }
-          },
-          {
-            "id": "4db5ece65032d983",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "OpenID Connect (OIDC).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "OpenID Connect (OIDC)"
-            }
-          },
-          {
-            "id": "595a81ff1982971d",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "Revisions and Tags"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -156,6 +117,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Kubernetes Advanced Service Mesh Istio/Revisions and Tags.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -211,7 +173,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 288.699951171875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -224,38 +186,42 @@
       "bases:Create new base": false
     }
   },
-  "active": "595a81ff1982971d",
+  "active": "68ff2a636cd3a05a",
   "lastOpenFiles": [
-    "Kubernetes/Software Bill of Materials (SBOM).md",
-    "Mối liên hệ giữa Keycloak và OpenID Connect (OIDC).md",
-    "OpenID Connect (OIDC).md",
-    "Keycloak.md",
-    "GitOps/GitOps Principles.md",
-    "GitOps/Creating Repositories via a Secret stored in AWS Secrets Manager using ExternalSecret.md",
-    "Kubernetes/Helm.md",
-    "GitOps/OCI chart.md",
-    "GitOps/Wrapper Chart.md",
-    "So sánh Helm và Kustomize.md",
-    "Kubernetes/Istio.md",
+    "Kubernetes/Ingress Controller.md",
+    "Kubernetes Advanced Service Mesh Istio/Revisions and Tags.md",
+    "Kubernetes/Pod Security Admission.md",
+    "Kubernetes/K8sPSPPrivilegedContainer.md",
+    "Kubernetes Advanced Service Mesh Istio/Tracing.md",
+    "Kubernetes/Annotations.md",
+    "Kubernetes/Server-Side Apply (SSA).md",
+    "Kubernetes/Service.md",
+    "Kubernetes Advanced Service Mesh Istio/Circuit Breaking and Outlier Detection with Istio.md",
+    "Kubernetes Advanced Service Mesh Istio/Error TLS Handshake.md",
+    "Kubernetes/Tại sao cần kube-flannel trong khi đã có kube-proxy.md",
+    "Kubernetes Advanced Service Mesh Istio/Timeouts, Retries, and Fault Injection with Istio.md",
+    "Helm/Helm.md",
+    "Kubernetes Advanced Service Mesh Istio/Process in container istio-proxy.md",
+    "Kubernetes Advanced Service Mesh Istio/Istio.md",
+    "Kubernetes Advanced Service Mesh Istio",
+    "DataOps/Data Mart.md",
+    "DataOps/Dimensional Modeling.md",
+    "DataOps/Pipeline Monitoring.md",
+    "DataOps/Data Lineage.md",
+    "DataOps/Great Expectations.md",
+    "DataOps/Great Expectation.md",
+    "Docker/Harden Docker Containers at Runtime.md",
+    "DataOps",
+    "Docker/Docker Engine.md",
+    "Docker/Build Docker Images for AMD64 and ARM64.md",
+    "Docker/BuildKit.md",
+    "Docker",
+    "Imperative style vs Declarative style.md",
+    "Helm",
     "Monitoring & Logging",
     "GitOps",
-    "Kubernetes/Falco.md",
-    "Kubernetes/Image netshoot.md",
-    "Kubernetes/CNI.md",
-    "Networking/WireGuard.md",
-    "Kubernetes/CoreDNS.md",
-    "Kubernetes/Tại sao cần kube-flannel trong khi đã có kube-proxy.md",
-    "Kubernetes/Flannel manifest.md",
-    "Networking/Overlay Network.md",
-    "Networking/VXLAN.md",
-    "Jinja2.md",
     "Networking",
-    "Kubernetes/Tại sao cài AppArmor trên WSL thì container trong Pod lại có thể dùng profile trên WSL.md",
-    "Linux/Tại sao cần apparmor_parser mỗi khi cần apply profile của AppArmor.md",
-    "Linux/So sánh chi tiết SELinux và AppArmor.md",
     "Linux",
-    "Kubernetes/Probes.md",
-    "Kubernetes/Bảng so sánh chi tiết giữa Flannel, Calico, và Cilium.md",
     "Attachments",
     "Attachments/Pasted image 20261014190607.png",
     "Attachments/Pasted image 20261014190439.png",
