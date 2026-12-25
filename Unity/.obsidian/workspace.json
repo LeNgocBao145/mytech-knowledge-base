@@ -11,10 +11,14 @@
             "id": "cd956b627ce9cd92",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Object Pool.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Object Pool"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Object Pool.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -182,8 +187,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "a4bc7a33ef97afb0",
+  "active": "cd956b627ce9cd92",
   "lastOpenFiles": [
+    "Object Pool.md",
     "Tile Pallette.md",
     "Bug Note.md",
     "Audio.md",
