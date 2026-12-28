@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataOps/Dimensional Modeling.md",
+                "file": "DataOps/Data Profiling.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Dimensional Modeling"
+              "title": "Data Profiling"
             }
           }
         ]
@@ -120,7 +120,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "DataOps/Dimensional Modeling.md",
+                "file": "DataOps/Data Profiling.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -191,6 +191,8 @@
   },
   "active": "eef4d79f2485560a",
   "lastOpenFiles": [
+    "DataOps/Dimensional Modeling.md",
+    "DataOps/Data Profiling.md",
     "DataOps/Data Mart.md",
     "MLOps/Feature Store.md",
     "MLOps/Hyperparameters.md",
@@ -216,9 +218,7 @@
     "Kubernetes Advanced Service Mesh Istio/Process in container istio-proxy.md",
     "Kubernetes Advanced Service Mesh Istio/Istio.md",
     "Kubernetes Advanced Service Mesh Istio",
-    "DataOps/Dimensional Modeling.md",
     "DataOps/Pipeline Monitoring.md",
-    "DataOps/Data Lineage.md",
     "DataOps",
     "Docker",
     "Helm",

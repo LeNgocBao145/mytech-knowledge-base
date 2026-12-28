@@ -29,14 +29,51 @@
               "state": {
                 "file": "RAG/Retrieval Methods.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Retrieval Methods"
             }
+          },
+          {
+            "id": "110346e9c5892a76",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Temperature Softmax.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Temperature Softmax"
+            }
+          },
+          {
+            "id": "4bac4990aabf5851",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "QLoRA.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "QLoRA"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       },
       {
         "id": "d2861324c252e67b",
@@ -130,7 +167,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "RAG/Retrieval Methods.md",
+                "file": "QLoRA.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -218,10 +255,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "f979bfc2e6b0cceb",
+  "active": "4bac4990aabf5851",
   "lastOpenFiles": [
-    "RAG/Rerank.md",
+    "Temperature Softmax.md",
+    "QLoRA.md",
     "RAG/Retrieval Methods.md",
+    "RAG/Rerank.md",
     "RAG/Chunking Strategies.md",
     "RAG",
     "Welcome.md"
