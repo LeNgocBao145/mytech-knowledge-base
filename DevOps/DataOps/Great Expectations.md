@@ -1,4 +1,4 @@
-**Great Expectations (GX)** trong DataOps là một thư viện Python mã nguồn mở dùng để **kiểm thử chất lượng dữ liệu (Data Quality Testing), lập tài liệu (Documentation) và lập hồ sơ dữ liệu (Data Profiling)** tự động trong các đường ống dữ liệu (Data Pipelines).
+**Great Expectations (GX)** trong DataOps là một thư viện Python mã nguồn mở dùng để **kiểm thử chất lượng dữ liệu (Data Quality Testing), lập tài liệu (Documentation) và lập hồ sơ dữ liệu ([[Data Profiling]])** tự động trong các đường ống dữ liệu (Data Pipelines).
 
 Nếu ví phần mềm có Unit Test / Integration Test (như JUnit, xUnit, Playwright) trong CI/CD thì Great Expectations đóng vai trò tương tự nhưng dành cho **dữ liệu** — giúp phát hiện dữ liệu bẩn, sai lệch hoặc thiếu hụt trước khi chúng làm hỏng báo cáo BI hay mô hình AI/ML ở hạ nguồn.
 

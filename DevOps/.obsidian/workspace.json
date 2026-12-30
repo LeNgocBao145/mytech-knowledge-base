@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataOps/Data Profiling.md",
+                "file": "DataOps/Great Expectations.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Data Profiling"
+              "title": "Great Expectations"
             }
           }
         ]
@@ -120,7 +120,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "DataOps/Data Profiling.md",
+                "file": "DataOps/Great Expectations.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -191,7 +191,10 @@
   },
   "active": "eef4d79f2485560a",
   "lastOpenFiles": [
+    "DataOps/Pipeline Monitoring.md",
+    "DataOps/Great Expectations.md",
     "DataOps/Dimensional Modeling.md",
+    "DataOps/Data Lineage.md",
     "DataOps/Data Profiling.md",
     "DataOps/Data Mart.md",
     "MLOps/Feature Store.md",
@@ -215,10 +218,7 @@
     "Kubernetes/Tại sao cần kube-flannel trong khi đã có kube-proxy.md",
     "Kubernetes Advanced Service Mesh Istio/Timeouts, Retries, and Fault Injection with Istio.md",
     "Helm/Helm.md",
-    "Kubernetes Advanced Service Mesh Istio/Process in container istio-proxy.md",
-    "Kubernetes Advanced Service Mesh Istio/Istio.md",
     "Kubernetes Advanced Service Mesh Istio",
-    "DataOps/Pipeline Monitoring.md",
     "DataOps",
     "Docker",
     "Helm",
